@@ -1,0 +1,38 @@
+# Rams Design Review
+
+> A free Claude skill that reviews a design (screenshot, Figma link, live URL or UI code) against Dieter Rams' ten principles of good design and tells you which principle each mistake breaks, with a concrete fix for each issue.
+
+Made by Petr Ševcovic, a senior product designer in Prague. The skill is open source on GitHub.
+
+## How it works
+
+1. Share the design: a screenshot, a Figma link, a live URL or UI code.
+2. Answer up to four questions: the goal, the users, how finished it is, and what it has to follow. It skips anything the design already answers.
+3. Get the review: a one-line verdict, issues ranked by severity with a fix for each, and a table covering all ten principles. Only real problems are reported.
+
+## The ten principles it checks
+
+1. Innovative: copied patterns with no reason, missed better interactions
+2. Useful: elements that don't serve the user's goal, a buried primary task
+3. Aesthetic: inconsistent spacing, alignment, type and color, weak hierarchy
+4. Understandable: unclear labels, icons without text, ambiguous buttons
+5. Unobtrusive: decoration competing with content, loud colors and animation
+6. Honest: dark patterns like fake urgency, hidden costs, confirmshaming
+7. Long-lasting: trend-driven styling with no functional reason
+8. Thorough down to the last detail: missing empty, loading and error states, accessibility gaps
+9. Environmentally friendly: heavy assets, autoplaying video, needless steps
+10. As little design as possible: redundant elements, duplicate calls to action
+
+## Install
+
+- Claude app: download SKILL.md, put it in a folder named `rams-design-review`, zip it and upload it under Settings → Capabilities → Skills.
+- Claude Code: save SKILL.md to `~/.claude/skills/rams-design-review/SKILL.md`.
+
+Then ask "Review this with Rams principles" and attach your design.
+
+## Links
+
+- [Rams Design Review](https://rams-design-review.petrbuild.app/): the site, with an example review
+- [GitHub repository](https://github.com/Sevcovic/rams-design-review)
+- [SKILL.md](https://github.com/Sevcovic/rams-design-review/raw/main/skill/SKILL.md): the skill file
+- [petrbuild](https://petrbuild.app/): other projects by the same author
